@@ -1,0 +1,128 @@
+{
+ "format": 1,
+ "games": [
+  {
+   "id": "snowed-in",
+   "name": "Snowed In",
+   "blurb": "A huge storm has buried the town. Dig out, help your neighbours and find a truck.",
+   "back": "#14203a",
+   "ink": "#eef4fc",
+   "button": "#9ad0ff",
+   "on": "#0c1526",
+   "kind": "app",
+   "package": "ca.mercy.snowedin",
+   "stable": {
+    "version": "7",
+    "code": 9,
+    "url": "https://raw.githubusercontent.com/7178543-collab/game-downloads/main/apps/SnowedIn-v7.apk",
+    "sha256": "b3f0f431e9284fc1bace188fddac2f8ac99a14cf3b2d335f0ed8cbb4b5f9eddc",
+    "size": 31760623,
+    "note": "Up to four people in one town, online."
+   },
+   "testing": {
+    "version": "7.1",
+    "code": 10,
+    "url": "https://raw.githubusercontent.com/7178543-collab/game-downloads/main/apps/SnowedIn-v7.1.apk",
+    "sha256": "158ef00e0b025617d0f56cea2deb1a922bbc482535afb4a9d793c6ee573b1d6d",
+    "size": 31764719,
+    "note": "Digging in deep snow works with every scoop now. The dump truck bed tips up."
+   }
+  },
+  {
+   "id": "salvage-space",
+   "name": "Salvage Space",
+   "blurb": "Build your own spaceship and take it out hunting for wrecks.",
+   "back": "#05060a",
+   "ink": "#e8f4ff",
+   "button": "#4aa8ff",
+   "on": "#03111f",
+   "kind": "app",
+   "package": "com.tsmithgame.salvagespace",
+   "testing": {
+    "version": "2.4 RC6",
+    "code": 2406,
+    "url": "https://raw.githubusercontent.com/7178543-collab/game-downloads/main/apps/Salvage-Space-V2.4-Player-RC6.apk",
+    "sha256": "214ffbc0cd0e85fa338a8910a727513737c8f1d539ddef2dcfc295b1e36ae4cd",
+    "size": 7729709,
+    "note": "Solo, works offline."
+   }
+  },
+  {
+   "id": "townball-run-2",
+   "name": "Townball Run 2",
+   "blurb": "Race cartoon cars around Bradford, alone or online with friends.",
+   "back": "#2a1f5c",
+   "ink": "#fff8e8",
+   "button": "#ffd23f",
+   "on": "#1a1420",
+   "kind": "web",
+   "url": "https://townball-v2.onrender.com/",
+   "sideways": true
+  },
+  {
+   "id": "townball-party",
+   "name": "Townball Party",
+   "blurb": "Everyone grabs a phone, joins the same room and races in teams. Up to 10 players.",
+   "back": "#3a2d78",
+   "ink": "#fff8e8",
+   "button": "#36b56a",
+   "on": "#0b1a10",
+   "kind": "web",
+   "url": "https://townball-party.onrender.com/",
+   "sideways": true
+  },
+  {
+   "id": "shovel",
+   "name": "Shovel",
+   "blurb": "Clear the driveway with your shovel before you run out of energy.",
+   "back": "#dff0ff",
+   "ink": "#0f2c4d",
+   "button": "#1a5cb0",
+   "on": "#ffffff",
+   "kind": "web",
+   "url": "https://shovel-test.onrender.com/"
+  },
+  {
+   "id": "hog-wild-escape",
+   "name": "Hog Wild Escape",
+   "blurb": "Tap the pigs in the right order and get them all home to the barn.",
+   "back": "#fff7e8",
+   "ink": "#3b2a1a",
+   "button": "#c73a34",
+   "on": "#ffffff",
+   "kind": "web",
+   "url": "https://taylors-games.onrender.com/play/hog-wild-escape/"
+  },
+  {
+   "id": "let-it-pile",
+   "name": "Let It Pile",
+   "blurb": "Roll snowballs, stack snowmen and watch the cheer add up.",
+   "back": "#191a1b",
+   "ink": "#f1f0ec",
+   "button": "#f1f0ec",
+   "on": "#191a1b",
+   "kind": "web",
+   "url": "https://taylors-games.onrender.com/play/let-it-pile/"
+  },
+  {
+   "id": "townball-run",
+   "name": "Townball Run",
+   "blurb": "The original. Take a drive on the real streets of Bradford.",
+   "back": "#2a1a10",
+   "ink": "#ffe3c4",
+   "button": "#ff8a2a",
+   "on": "#2a1200",
+   "kind": "web",
+   "url": "https://townball-run.onrender.com/",
+   "sideways": true
+  }
+ ],
+ "number": 1,
+ "launcher": {
+  "version": "1",
+  "code": 1,
+  "url": "https://raw.githubusercontent.com/7178543-collab/game-downloads/main/apps/TaylorsGames-1.apk",
+  "sha256": "b02b5903285b21def6bf3b57e80472ddbd25482895fa88732d5c7053775cbb44",
+  "size": 238932
+ }
+}
