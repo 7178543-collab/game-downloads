@@ -12,20 +12,12 @@
    "kind": "app",
    "package": "ca.mercy.snowedin",
    "stable": {
-    "version": "7",
-    "code": 9,
-    "url": "https://raw.githubusercontent.com/7178543-collab/game-downloads/main/apps/SnowedIn-v7.apk",
-    "sha256": "b3f0f431e9284fc1bace188fddac2f8ac99a14cf3b2d335f0ed8cbb4b5f9eddc",
-    "size": 31760623,
-    "note": "Up to four people in one town, online."
-   },
-   "testing": {
     "version": "7.2",
     "code": 11,
     "url": "https://raw.githubusercontent.com/7178543-collab/game-downloads/main/apps/SnowedIn-v7.2.apk",
     "sha256": "90666259e081383f4ade82591a5b2979c8604c8fdc05b986c830b3f411328197",
     "size": 37712527,
-    "note": "Starts with the new Pull Cord Games film. Tap to skip it. The game itself is the same as 7.1."
+    "note": "Every scoop digs deep snow now. Up to four people in one town, online."
    }
   },
   {
@@ -117,7 +109,7 @@
    "sideways": true
   }
  ],
- "number": 2,
+ "number": 3,
  "launcher": {
   "version": "1",
   "code": 1,
