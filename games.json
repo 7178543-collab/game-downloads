@@ -115,9 +115,29 @@
    "kind": "web",
    "url": "https://townball-run.onrender.com/",
    "sideways": true
+  },
+  {
+   "id": "map-maker",
+   "name": "Map Maker",
+   "blurb": "Draw towns and star maps for Snowed In, Townball and Salvage Space.",
+   "cover": "https://raw.githubusercontent.com/7178543-collab/game-downloads/main/covers/map-maker.webp",
+   "back": "#c9dba8",
+   "ink": "#13242e",
+   "button": "#d6127e",
+   "on": "#ffffff",
+   "kind": "app",
+   "package": "ca.pullcordgames.mapmaker",
+   "testing": {
+    "version": "1",
+    "code": 1,
+    "url": "https://raw.githubusercontent.com/7178543-collab/game-downloads/main/apps/PullCordMapMaker-1.apk",
+    "sha256": "28374aee4a6a244f78e98bb54ba67700849a5ef42fca3779cd57e1e5c35308fb",
+    "size": 751254,
+    "note": "Works offline. Maps stay on this phone, so save a backup file of any you care about."
+   }
   }
  ],
- "number": 4,
+ "number": 5,
  "launcher": {
   "version": "2",
   "code": 2,
