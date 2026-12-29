@@ -18,6 +18,14 @@
     "sha256": "90666259e081383f4ade82591a5b2979c8604c8fdc05b986c830b3f411328197",
     "size": 37712527,
     "note": "Every scoop digs deep snow now. Up to four people in one town, online."
+   },
+   "testing": {
+    "version": "8",
+    "code": 12,
+    "url": "https://raw.githubusercontent.com/7178543-collab/game-downloads/main/apps/SnowedIn-v8.apk",
+    "sha256": "947b6e5cd33dbb5eacef7b70586857ca5085e93a96df5b28a13b30f2baf644b7",
+    "size": 37791075,
+    "note": "New trucks, winches on everything, gas by hand, parking brakes, batteries and really dark nights. Your game carries on."
    }
   },
   {
@@ -109,7 +117,7 @@
    "sideways": true
   }
  ],
- "number": 3,
+ "number": 4,
  "launcher": {
   "version": "2",
   "code": 2,
