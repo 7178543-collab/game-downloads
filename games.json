@@ -111,10 +111,10 @@
  ],
  "number": 3,
  "launcher": {
-  "version": "1",
-  "code": 1,
-  "url": "https://raw.githubusercontent.com/7178543-collab/game-downloads/main/apps/TaylorsGames-1.apk",
-  "sha256": "b02b5903285b21def6bf3b57e80472ddbd25482895fa88732d5c7053775cbb44",
-  "size": 238932
+  "version": "2",
+  "code": 2,
+  "url": "https://raw.githubusercontent.com/7178543-collab/game-downloads/main/apps/PullCordGames-2.apk",
+  "sha256": "ea431596adb7bdfe06e83ee1b3501ffa65b149e767938bb100411504c17fd12d",
+  "size": 230964
  }
 }
