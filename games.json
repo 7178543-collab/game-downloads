@@ -20,12 +20,12 @@
     "note": "Up to four people in one town, online."
    },
    "testing": {
-    "version": "7.1",
-    "code": 10,
-    "url": "https://raw.githubusercontent.com/7178543-collab/game-downloads/main/apps/SnowedIn-v7.1.apk",
-    "sha256": "158ef00e0b025617d0f56cea2deb1a922bbc482535afb4a9d793c6ee573b1d6d",
-    "size": 31764719,
-    "note": "Digging in deep snow works with every scoop now. The dump truck bed tips up."
+    "version": "7.2",
+    "code": 11,
+    "url": "https://raw.githubusercontent.com/7178543-collab/game-downloads/main/apps/SnowedIn-v7.2.apk",
+    "sha256": "90666259e081383f4ade82591a5b2979c8604c8fdc05b986c830b3f411328197",
+    "size": 37712527,
+    "note": "Starts with the new Pull Cord Games film. Tap to skip it. The game itself is the same as 7.1."
    }
   },
   {
@@ -117,7 +117,7 @@
    "sideways": true
   }
  ],
- "number": 1,
+ "number": 2,
  "launcher": {
   "version": "1",
   "code": 1,
