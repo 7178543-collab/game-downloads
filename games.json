@@ -29,6 +29,26 @@
    }
   },
   {
+   "id": "snowed-in-v9",
+   "name": "Snowed In v9",
+   "blurb": "The new Mercy: 26 roads, 207 houses, real hills and a frozen pond. Drive around and dig.",
+   "back": "#14203a",
+   "ink": "#eef4fc",
+   "button": "#9ad0ff",
+   "on": "#0c1526",
+   "kind": "app",
+   "package": "ca.mercy.snowedin.v9",
+   "cover": "covers/snowed-in.webp",
+   "testing": {
+    "version": "9.0",
+    "code": 13,
+    "url": "https://raw.githubusercontent.com/7178543-collab/game-downloads/main/apps/SnowedIn-v9.0.apk",
+    "sha256": "ac9d5a71a13614467bf348d6dc0d212589b8b298d512ca3443d1089ddcbbc58a",
+    "size": 51369316,
+    "note": "A separate app, so your other Snowed In stays as it is. No jobs yet. The test yard has every machine."
+   }
+  },
+  {
    "id": "salvage-space",
    "name": "Salvage Space",
    "blurb": "Build your own spaceship and take it out hunting for wrecks.",
@@ -137,7 +157,7 @@
    }
   }
  ],
- "number": 5,
+ "number": 6,
  "launcher": {
   "version": "2",
   "code": 2,
