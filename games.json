@@ -68,21 +68,10 @@
    }
   },
   {
-   "id": "townball-run-2",
-   "name": "Townball Run 2",
-   "blurb": "Race cartoon cars around Bradford, alone or online with friends.",
-   "back": "#2a1f5c",
-   "ink": "#fff8e8",
-   "button": "#ffd23f",
-   "on": "#1a1420",
-   "kind": "web",
-   "url": "https://townball-v2.onrender.com/",
-   "sideways": true
-  },
-  {
-   "id": "townball-party",
-   "name": "Townball Party",
+   "id": "townball-run",
+   "name": "Townball Run",
    "blurb": "Everyone grabs a phone, joins the same room and races in teams. Up to 10 players.",
+   "cover": "https://raw.githubusercontent.com/7178543-collab/game-downloads/main/covers/townball-run.webp",
    "back": "#3a2d78",
    "ink": "#fff8e8",
    "button": "#36b56a",
@@ -125,18 +114,6 @@
    "url": "https://taylors-games.onrender.com/play/let-it-pile/"
   },
   {
-   "id": "townball-run",
-   "name": "Townball Run",
-   "blurb": "The original. Take a drive on the real streets of Bradford.",
-   "back": "#2a1a10",
-   "ink": "#ffe3c4",
-   "button": "#ff8a2a",
-   "on": "#2a1200",
-   "kind": "web",
-   "url": "https://townball-run.onrender.com/",
-   "sideways": true
-  },
-  {
    "id": "map-maker",
    "name": "Map Maker",
    "blurb": "Draw towns and star maps for Snowed In, Townball and Salvage Space.",
@@ -157,7 +134,7 @@
    }
   }
  ],
- "number": 6,
+ "number": 7,
  "launcher": {
   "version": "2",
   "code": 2,
